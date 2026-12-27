@@ -5,7 +5,7 @@
  * @package Hide_A_Post
  */
 
-define( 'HAP_VERSION', '2.0.0' );
+define( 'HAP_VERSION', '2.0.2' );
 define( 'HAP_FILE', dirname( __DIR__ ) . '/hide-a-post.php' );
 define( 'HAP_BASENAME', 'hide-a-post/hide-a-post.php' );
 define( 'HAP_DIR', dirname( __DIR__ ) . '/' );
