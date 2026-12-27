@@ -616,10 +616,6 @@ final class HAP_Query_Filter {
 	 */
 	private function redact_block_list( WP_Block_List $block_list ) {
 		foreach ( $block_list as $block ) {
-			if ( ! ( $block instanceof WP_Block ) ) {
-				continue;
-			}
-
 			$attrs = isset( $block->parsed_block['attrs'] ) && is_array( $block->parsed_block['attrs'] ) ? $block->parsed_block['attrs'] : array();
 			if ( 'core/navigation-submenu' === $block->name && $this->should_redact_submenu( $attrs ) ) {
 				$block->parsed_block['attrs'] = $this->redact_navigation_attrs( $attrs );
