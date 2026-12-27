@@ -3,7 +3,7 @@
  * Plugin Name:       Hide A Post
  * Plugin URI:        https://github.com/jrybacek/hide-a-post
  * Description:       WordPress plugin that hides posts on the site, search, and WordPress admin from non-Administrators using one or more categories.
- * Version:           2.0.0
+ * Version:           2.0.2
  * Requires at least: 7.0
  * Requires PHP:      7.4
  * Author:            Joe Rybacek
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HAP_VERSION', '2.0.0' );
+define( 'HAP_VERSION', '2.0.2' );
 define( 'HAP_FILE', __FILE__ );
 define( 'HAP_BASENAME', plugin_basename( __FILE__ ) );
 define( 'HAP_DIR', plugin_dir_path( __FILE__ ) );

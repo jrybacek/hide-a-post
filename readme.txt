@@ -3,9 +3,9 @@ Contributors: jrybacek
 Donate link: https://www.paypal.me/jrybacek
 Tags: hide, posts, category, tabletop-gaming, pathfinder
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,6 +79,11 @@ Through [Buy Me a Coffee](https://www.buymeacoffee.com/jrybacek) or [PayPal](htt
 
 == Changelog ==
 
+= 2.0.2 =
+* Tested with WordPress 7.2.
+* Removed a redundant block type check. Nothing changes in how posts are hidden.
+* Version 2.0.1 was never published on WordPress.org.
+
 = 2.0.0 =
 * Modernized plugin architecture for WordPress 7.0+ (tested up to 7.1) and PHP 7.4–8.5.
 * Fixed fatal `TypeError` crash when listing posts via WP-CLI.
@@ -110,6 +115,9 @@ Through [Buy Me a Coffee](https://www.buymeacoffee.com/jrybacek) or [PayPal](htt
 * Initial release.
 
 == Upgrade Notice ==
+
+= 2.0.2 =
+Tested with WordPress 7.2. No changes to settings or to how posts are hidden.
 
 = 2.0.0 =
 Requires WordPress 7.0+ and PHP 7.4+. Administrator posts in your default category (Settings → Writing), not just "Uncategorized", are now hidden. Upgrade in place; do not deactivate 1.x first, as 1.x deletes its settings on deactivation. Also hardens menus, REST, and wp-admin.

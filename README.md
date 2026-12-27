@@ -31,7 +31,7 @@ This plugin was created for a tabletop gaming group using WordPress to collabora
 
 ### Requirements
 
-- **WordPress:** 7.0+ (recommended: 7.1)
+- **WordPress:** 7.0+ (recommended: 7.2)
 - **PHP:** 7.4+ (recommended: 8.5)
 
 ### Manual Installation
